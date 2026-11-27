@@ -9,9 +9,9 @@
   <a href="https://codolio.com/profile/rishabhraj2511">Codolio</a>
 </p>
 
-I like building software for the things people do every day. With **VaultX**, that meant putting a PIN between a click and a revealed password. With **Roof**, it meant letting someone take a filtered list of warranties out of the app as a CSV.
+Full-stack developer focused on building practical web products, browser extensions and reliable APIs. My recent work spans credential security, document management and collaborative task tools.
 
-## Selected work
+## Selected projects
 
 <p align="center">
   <a href="https://github.com/rishabhraj2511/Password-Manager"><img src="./assets/vaultx.svg" width="390" alt="VaultX. A Chrome extension for separate credential vaults and PIN-protected password viewing. Open the repository."></a>
@@ -32,14 +32,14 @@ I like building software for the things people do every day. With **VaultX**, th
 
 </details>
 
-## My toolkit
+## Technology
 
 <p align="center">
   <img src="./assets/frontend.svg" width="390" alt="Interface tools: React, TypeScript, JavaScript, Tailwind CSS and Vite.">
   <img src="./assets/backend.svg" width="390" alt="API and storage tools: Node.js, FastAPI, Python, MongoDB and PostgreSQL.">
 </p>
 
-## Inside the code
+## Language breakdown
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg">
