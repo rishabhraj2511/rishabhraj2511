@@ -1,55 +1,39 @@
-<p align="center">
-  <img src="./assets/workstation.svg" width="100%" alt="Rishabh Raj, full-stack developer. A retro computer blinks at a desk overlooking a sunset skyline.">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/motion/intro-small.svg">
+  <img width="100%" src="./assets/motion/intro.svg" alt="Rishabh Raj. Full-stack developer building web applications, Chrome extensions and APIs.">
+</picture>
+
+[**Visit my portfolio ↗**](https://rishabh-portfolio-gules.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rishabhraj2511) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/rishabhraj2511/) &nbsp; · &nbsp; [Codolio](https://codolio.com/profile/rishabhraj2511)
+
+## Selected work
 
 <p align="center">
-  <a href="https://rishabh-portfolio-gules.vercel.app/"><b>Visit my portfolio ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/rishabhraj2511">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/rishabhraj2511/">LeetCode</a> &nbsp; · &nbsp;
-  <a href="https://codolio.com/profile/rishabhraj2511">Codolio</a>
+  <a href="https://github.com/rishabhraj2511/Password-Manager"><img width="390" src="./assets/motion/vaultx.svg" alt="VaultX. A Chrome extension for organizing credentials in vaults with PIN-protected password viewing. View source."></a>
+  <a href="https://github.com/mansiverma897993/Roof/pull/2"><img width="390" src="./assets/motion/roof.svg" alt="Roof. My merged contribution exports filtered warranty records to CSV. View pull request 2."></a>
+  <a href="https://github.com/rishabhraj2511/Taskify"><img width="390" src="./assets/motion/taskify.svg" alt="Taskify. A React task dashboard with assignees, priorities and deadlines. View source."></a>
+  <a href="https://github.com/rishabhraj2511/Rishabh-Portfolio"><img width="390" src="./assets/motion/portfolio.svg" alt="Portfolio. My personal website built with React, Tailwind CSS and Radix UI. View source."></a>
 </p>
 
-Full-stack developer focused on building practical web products, browser extensions and reliable APIs. My recent work spans credential security, document management and collaborative task tools.
+**Published** · In VaultX, the Chrome extension handles credential entry and a FastAPI service manages the vaults. [Release v1.0.0 ↗](https://github.com/rishabhraj2511/Password-Manager/releases/tag/v1.0.0)
 
-## Selected projects
+**Merged** · I added CSV export to Roof, a collaborative warranty tracker. The exported rows follow the search and status filters already applied on screen. [Review the changes ↗](https://github.com/mansiverma897993/Roof/pull/2/files)
+
+## Toolkit
 
 <p align="center">
-  <a href="https://github.com/rishabhraj2511/Password-Manager"><img src="./assets/vaultx.svg" width="390" alt="VaultX. A Chrome extension for separate credential vaults and PIN-protected password viewing. Open the repository."></a>
-  <a href="https://github.com/mansiverma897993/Roof/pull/2"><img src="./assets/roof.svg" width="390" alt="Roof. My merged open-source contribution adds CSV export for filtered warranty records. Open the pull request."></a>
-  <a href="https://github.com/rishabhraj2511/Taskify"><img src="./assets/taskify.svg" width="390" alt="Taskify. A React dashboard for assigning tasks, priorities and deadlines. Open the repository."></a>
-  <a href="https://github.com/rishabhraj2511/Rishabh-Portfolio"><img src="./assets/portfolio.svg" width="390" alt="Portfolio. My personal site built with React and Tailwind CSS. Open its source."></a>
+  <img width="390" src="./assets/motion/frontend.svg" alt="Interface tools: React, TypeScript, JavaScript, Tailwind CSS and Vite.">
+  <img width="390" src="./assets/motion/backend.svg" alt="APIs and storage: Node.js, FastAPI, Python, MongoDB and PostgreSQL.">
 </p>
-
-[**VaultX v1.0.0 release ↗**](https://github.com/rishabhraj2511/Password-Manager/releases/tag/v1.0.0) &nbsp; · &nbsp; [**Roof merged pull request ↗**](https://github.com/mansiverma897993/Roof/pull/2)
-
-<details>
-<summary><b>Look inside the projects</b></summary>
-
-- **VaultX** pairs a Manifest V3 extension with a Python API and PostgreSQL. [Explore the API routes](https://github.com/rishabhraj2511/Password-Manager/tree/main/Backend/app/routes)
-- **Roof** is a collaborative warranty tracker. My export follows the active search and status filters, escapes CSV fields, and includes a UTF-8 byte order mark for spreadsheet compatibility. [See the merged changes](https://github.com/mansiverma897993/Roof/pull/2/files)
-- **Taskify** brings a deadline, an assignee, a priority and tags together in the task editor. [Read the React implementation](https://github.com/rishabhraj2511/Taskify/blob/main/src/pages/Tasks.jsx)
-- **My portfolio** uses Radix UI primitives and Tailwind CSS for its project showcase and timeline. [Visit the site](https://rishabh-portfolio-gules.vercel.app/)
-
-</details>
-
-## Technology
-
-<p align="center">
-  <img src="./assets/frontend.svg" width="390" alt="Interface tools: React, TypeScript, JavaScript, Tailwind CSS and Vite.">
-  <img src="./assets/backend.svg" width="390" alt="API and storage tools: Node.js, FastAPI, Python, MongoDB and PostgreSQL.">
-</p>
-
-## Language breakdown
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg">
-  <img src="./assets/languages.svg" width="100%" alt="Source bytes in four public projects on November 27, 2026. JavaScript 48.0%, TypeScript 26.1%, Python 15.0%, CSS 10.7%, HTML 0.3%.">
+  <source media="(max-width: 600px)" srcset="./assets/motion/languages-small.svg">
+  <img width="100%" src="./assets/motion/languages.svg" alt="Source file sizes in four public projects on November 27, 2026. JavaScript 48.0%, TypeScript 26.1%, Python 15.0%, CSS 10.7% and HTML 0.3%.">
 </picture>
 
 <details>
-<summary>What went into this chart?</summary>
+<summary>Repositories behind the chart</summary>
 
-I counted file sizes on the default branches of four public repositories. JSX is grouped with JavaScript and TSX with TypeScript. The comparison covers 120 files across the five languages shown.
+The percentages use file sizes from 120 files on the default branches of four repositories. JSX counts toward JavaScript and TSX toward TypeScript.
 
 [VaultX](https://github.com/rishabhraj2511/Password-Manager) · [Taskify](https://github.com/rishabhraj2511/Taskify) · [Portfolio](https://github.com/rishabhraj2511/Rishabh-Portfolio) · [Student Feedback API](https://github.com/rishabhraj2511/FSD_CA_2)
 
