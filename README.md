@@ -4,7 +4,7 @@
 
 I build web apps and browser extensions, from the React interface to the API and database. I’m especially interested in authentication, private file storage, and making interfaces easy to use.
 
-[**Explore my work ↓**](#featured-projects) · [**Portfolio source**](https://github.com/rishabhraj2511/Rishabh-Portfolio) · [**LinkedIn ↗**](https://www.linkedin.com/in/rishabh-raj-422477327/)
+[**Explore my work ↓**](#featured-projects) · [**Portfolio ↗**](https://rishabh-portfolio-gules.vercel.app/) · [**LinkedIn ↗**](https://www.linkedin.com/in/rishabhraj2511)
 
 ## Featured projects
 
