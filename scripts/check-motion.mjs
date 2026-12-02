@@ -27,7 +27,8 @@ window.addEventListener('load', () => {
   const mobile = matchMedia('(max-width:600px)').matches;
   for (const picture of document.querySelectorAll('picture')) {
     const img = picture.querySelector('img');
-    const expected = mobile ? picture.querySelector('source').getAttribute('srcset') : img.getAttribute('src');
+    const source = picture.querySelector('source');
+    const expected = mobile && source ? source.getAttribute('srcset') : img.getAttribute('src');
     if (!img.complete || !img.naturalWidth || img.currentSrc !== new URL(expected,document.baseURI).href) errors.push('picture: ' + expected);
   }
   for (const frame of document.querySelectorAll('iframe')) {
