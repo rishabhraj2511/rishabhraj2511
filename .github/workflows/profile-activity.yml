@@ -8,6 +8,9 @@ on:
     paths:
       - 'scripts/refresh-profile-activity.mjs'
       - 'scripts/render-contributions.mjs'
+      - 'scripts/check-motion.mjs'
+      - 'assets/**/*.svg'
+      - 'README.md'
       - '.github/workflows/profile-activity.yml'
 
 permissions:
@@ -33,6 +36,8 @@ jobs:
         run: node scripts/render-contributions.mjs
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Check desktop, mobile and reduced-motion artwork in Chrome
+        run: node scripts/check-motion.mjs
       - name: Publish activity artwork
         shell: bash
         run: |

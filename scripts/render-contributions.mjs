@@ -52,11 +52,14 @@ const metrics = [
   title(748,82,String(active.length),27,'#96e9cf',700),title(748,102,'active days',14),
   title(748,139,String(longest),27,'#ffca99',700),title(748,159,'day longest streak',14),
 ].join('');
+const tracerCSS = '.snake{animation:travel 50s linear infinite}@keyframes travel{from{stroke-dashoffset:7}to{stroke-dashoffset:-1000}}';
+function tracer(points, extra = '') {
+  return `<polyline points="${points}" fill="none" stroke="#f8cf87" stroke-opacity=".9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" stroke-dasharray="7 1000" class="snake" ${extra}/>`;
+}
 const calendar = frame(204,'Contribution calendar',period + '. ' + total + ' contributions. Animated snake traces the weeks.',
   title(25,37,'Contribution calendar',23,'#f1f7ff',700)+title(26,61,total+' contributions  ·  '+period,15,'#b6c6d8')+
   days.map(tile).join('')+
-  `<polyline points="${route}" fill="none" stroke="#f8cf87" stroke-opacity=".9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" stroke-dasharray="7 1000" class="snake"/>`+
-  metrics, '.snake{animation:travel 50s linear infinite}@keyframes travel{from{stroke-dashoffset:7}to{stroke-dashoffset:-1000}}');
+  tracer(route) + metrics, tracerCSS);
 const columnsPerRow = Math.ceil(weeks.length / 2);
 const month = new Intl.DateTimeFormat('en', { month:'short', year:'2-digit', timeZone:'UTC' });
 const strips = [0, 1].map(row => {
@@ -67,27 +70,31 @@ const strips = [0, 1].map(row => {
   const squares = strip.map(d =>
     `<rect x="${18 + d.column % columnsPerRow * 14}" y="${y + 12 + d.weekday * 13}" width="11" height="10" rx="2" fill="${color(d.contributionCount)}"><title>${d.date}: ${d.contributionCount}</title></rect>`
   ).join('');
-  return title(18,y,range,14,'#b6c6d8',600) + squares;
+  const points = sorted.filter(d => Math.floor(d.column / columnsPerRow) === row).map(d =>
+    `${23 + d.column % columnsPerRow * 14},${y + 17 + d.weekday * 13}`
+  ).join(' ');
+  return title(18,y,range,14,'#b6c6d8',600) + squares + tracer(points, `style="animation-duration:26s;animation-delay:-${row * 13}s"`);
 });
 const calendarCompact = frame(344,'Contribution calendar',period + '. ' + total + ' contributions.',
   title(18,35,'Contribution calendar',24,'#f1f7ff',700) +
   title(18,59,total + ' contributions · ' + active.length + ' active days',16,'#96e9cf') +
-  strips.join('') + title(18,328,'Longest streak: ' + longest + ' days',16,'#ffd3a6',600), '', 414);
+  strips.join('') + title(18,328,'Longest streak: ' + longest + ' days',16,'#ffd3a6',600), tracerCSS, 414);
 const polygons = [];
 for (const d of days) {
   const n=d.contributionCount, x=94+d.column*12.6-d.weekday*7.3, y=139+d.column*.65+d.weekday*4.8;
   const h=n ? 3+52*Math.log1p(n)/Math.log1p(peak) : 1;
   const pt=(x,y)=>x.toFixed(1)+','+y.toFixed(1);
-  const polygon=(points,fill)=>`<polygon points="${points.join(' ')}" fill="${fill}" stroke="#121c30" stroke-width=".55"/>`;
+  const polygon=(points,fill,attributes='')=>`<polygon ${attributes} points="${points.join(' ')}" fill="${fill}" stroke="#121c30" stroke-width=".55"/>`;
   const a=pt(x,y-h), b=pt(x+11,y+.8-h), c=pt(x+4.5,y+5.3-h), e=pt(x-6.5,y+4.5-h);
   polygons.push(`<g><title>${d.date}: ${n}</title>`+
     polygon([e,c,pt(x+4.5,y+5.3),pt(x-6.5,y+4.5)],n?'#248781':'#243449')+
     polygon([c,b,pt(x+11,y+.8),pt(x+4.5,y+5.3)],n?'#27576e':'#17273b')+
-    polygon([a,b,c,e],color(n))+'</g>');
+    polygon([a,b,c,e],color(n), n ? `class="rooftop" style="animation-delay:${(d.column * .16 - 8.5).toFixed(2)}s"` : '')+'</g>');
 }
 const skyline=frame(242,'Contribution skyline','Each column represents a day. Heights use a logarithmic scale. '+period,
   title(26,41,'A year in contributions',25,'#f5f7ff',700)+title(27,67,period+'  ·  one column per day',15,'#b6c6d8')+polygons.join('')+
-  title(869,222,'Peak day: '+peak,14,'#ffd3a6',600,'text-anchor="end"'));
+  title(869,222,'Peak day: '+peak,14,'#ffd3a6',600,'text-anchor="end"'),
+  '.rooftop{animation:sunlight 10s ease-in-out infinite}@keyframes sunlight{0%,23%,100%{stroke:#121c30;stroke-width:.55}11%{stroke:#ffdeaa;stroke-width:1.6}}');
 await mkdir('assets/showcase', {recursive:true});
 await Promise.all([
   writeFile('assets/showcase/calendar.svg',calendar),

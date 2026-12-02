@@ -12,7 +12,7 @@
 
 I’m Rishabh. I like building tools that people can use straight from their browser. I write **TypeScript** for interfaces, **Python** for APIs, and **Java** for algorithms.
 
-## Vanii
+## Vanii<img src="./assets/motion/sound.svg" width="30" alt="">
 
 <a href="https://rishabhraj2511.github.io/vanii/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rishabhraj2511/rishabhraj2511/main/assets/showcase/vanii-compact.svg"><img width="100%" src="./assets/showcase/vanii.svg" alt="Open Vanii, my multilingual meeting studio. Two illustrated captions show Hello in English and नमस्ते in Hindi."></picture></a>
 
@@ -21,7 +21,7 @@ In **Vanii**, each person can choose their caption language while staying in the
 **[Open Vanii ↗](https://rishabhraj2511.github.io/vanii/)** · Google sign-in to host a meeting. Guests sign in and join by invitation.
 
 <details>
-<summary><b>How a Vanii call works</b></summary>
+<summary><b>How a Vanii call works</b><img src="./assets/motion/sound.svg" width="20" alt=""></summary>
 
 - **The room** uses WebRTC for audio and video for up to eight people. Sharing a screen replaces the presenter’s outgoing camera track.
 - **The listener** chooses the caption language and can enable spoken playback. Speech recognition depends on browser support. A small set of Hindi–English phrases also works without a model download.
@@ -31,7 +31,7 @@ Built with React, TypeScript, vinext, Cloudflare Workers and D1.
 
 </details>
 
-## Selected work
+## Selected work<img src="./assets/motion/work.svg" width="30" alt="">
 
 <p align="center">
   <a href="https://github.com/rishabhraj2511/Password-Manager"><img width="350" src="./assets/spectrum/vaultx.svg" alt="VaultX. A Chrome extension for organizing credentials in vaults with PIN-protected password viewing. View source."></a>
@@ -47,7 +47,7 @@ Built with React, TypeScript, vinext, Cloudflare Workers and D1.
 | **Taskify** · React dashboard | The task editor puts assignees, priorities and deadlines together. [Explore the implementation](https://github.com/rishabhraj2511/Taskify/blob/main/src/pages/Tasks.jsx) |
 | **Portfolio** · Personal site | I built the interface with React, Tailwind CSS and Radix UI. [Visit the site](https://rishabh-portfolio-gules.vercel.app/) · [Browse the components](https://github.com/rishabhraj2511/Rishabh-Portfolio/tree/main/src/components) |
 
-## Languages & tools
+## Languages & tools<img src="./assets/motion/stack.svg" width="30" alt="">
 
 <p align="center">
   <img width="350" src="./assets/spectrum/languages.svg" alt="Programming and scripting: Java, Python, C and Bash.">
@@ -56,23 +56,23 @@ Built with React, TypeScript, vinext, Cloudflare Workers and D1.
 
 | Where I use them | Technologies |
 | --- | --- |
-| **Languages** | Java, Python, JavaScript, TypeScript, C, SQL, Bash |
-| **Web interfaces** | HTML, CSS, React, Next.js, React Router, Tailwind CSS, Radix UI, Framer Motion |
-| **APIs & real-time features** | Node.js, Express, FastAPI, REST, WebRTC, Cloudflare Workers |
-| **Databases** | PostgreSQL, MongoDB, SQLite, Cloudflare D1, MySQL |
-| **Browser extensions** | Chrome Manifest V3, background scripts, content scripts |
-| **Build & delivery** | Git, GitHub Actions, GitHub Pages, Vite, vinext, Cloudflare Wrangler |
+| <img src="./assets/motion/stack.svg" width="19" alt=""> **Languages** | Java, Python, JavaScript, TypeScript, C, SQL, Bash |
+| <img src="./assets/motion/web.svg" width="19" alt=""> **Web interfaces** | HTML, CSS, React, Next.js, React Router, Tailwind CSS, Radix UI, Framer Motion |
+| <img src="./assets/motion/api.svg" width="19" alt=""> **APIs & real-time features** | Node.js, Express, FastAPI, REST, WebRTC, Cloudflare Workers |
+| <img src="./assets/motion/data.svg" width="19" alt=""> **Databases** | PostgreSQL, MongoDB, SQLite, Cloudflare D1, MySQL |
+| <img src="./assets/motion/extension.svg" width="19" alt=""> **Browser extensions** | Chrome Manifest V3, background scripts, content scripts |
+| <img src="./assets/motion/delivery.svg" width="19" alt=""> **Build & delivery** | Git, GitHub Actions, GitHub Pages, Vite, vinext, Cloudflare Wrangler |
 
 <details>
-<summary><b>More tools and where I’ve used them</b></summary>
+<summary><b>More tools and where I’ve used them</b><img src="./assets/motion/stack.svg" width="20" alt=""></summary>
 
 | Area | Tools |
 | --- | --- |
-| Forms & charts | React Hook Form, Zod, Recharts |
-| API development | Axios, Uvicorn, SQLAlchemy, Alembic, Drizzle ORM, Mongoose, GridFS |
-| Authentication | Google Identity Services, JWT, bcrypt, TOTP |
-| Testing & tooling | React Testing Library, Supertest, ESLint, Prettier, PostCSS |
-| Security foundations I study | Linux, networking, Wireshark, threat modeling, digital forensics, OWASP basics |
+| <img src="./assets/motion/activity.svg" width="19" alt=""> Forms & charts | React Hook Form, Zod, Recharts |
+| <img src="./assets/motion/api.svg" width="19" alt=""> API development | Axios, Uvicorn, SQLAlchemy, Alembic, Drizzle ORM, Mongoose, GridFS |
+| <img src="./assets/motion/extension.svg" width="19" alt=""> Authentication | Google Identity Services, JWT, bcrypt, TOTP |
+| <img src="./assets/motion/web.svg" width="19" alt=""> Testing & tooling | React Testing Library, Supertest, ESLint, Prettier, PostCSS |
+| <img src="./assets/motion/stack.svg" width="19" alt=""> Security foundations I study | Linux, networking, Wireshark, threat modeling, digital forensics, OWASP basics |
 
 [Express routes in my Student Feedback API](https://github.com/rishabhraj2511/FSD_CA_2/blob/main/src/routes/feedbackRoutes.js) · [Programming and security skills in my portfolio](https://github.com/rishabhraj2511/Rishabh-Portfolio/blob/main/src/components/Skills.jsx)
 
@@ -85,7 +85,7 @@ The chart counts source files across 12 repositories reviewed on 28 November 202
 
 </details>
 
-## Java practice & GitHub activity
+## Java practice & GitHub activity<img src="./assets/motion/activity.svg" width="30" alt="">
 
 I solve LeetCode problems in **Java**. The animation walks through a binary search for 27. Next to it is my weekly commit history across seven public projects. [LeetCode profile](https://leetcode.com/u/rishabhraj2511/) · [Coding profiles on Codolio](https://codolio.com/profile/rishabhraj2511)
 
@@ -100,7 +100,7 @@ I solve LeetCode problems in **Java**. The animation walks through a binary sear
 </picture>
 
 <details>
-<summary><b>View the year in 3D and see what’s counted</b></summary>
+<summary><b>View the year in 3D and see what’s counted</b><img src="./assets/motion/activity.svg" width="20" alt=""></summary>
 
 <img width="100%" src="./assets/showcase/skyline.svg" alt="Isometric view of my GitHub contribution year. Each column is one day. Taller columns indicate more contributions.">
 
@@ -110,4 +110,6 @@ The calendar and skyline use my GitHub contribution calendar. The skyline uses a
 
 ---
 
-**Get in touch** · [LinkedIn](https://www.linkedin.com/in/rishabhraj2511) · [Portfolio](https://rishabh-portfolio-gules.vercel.app/)
+**Get in touch**<img src="./assets/motion/contact.svg" width="30" alt="">
+
+<a href="https://www.linkedin.com/in/rishabhraj2511"><img src="./assets/desk/link-linkedin.svg" width="122" alt="LinkedIn"></a> <a href="https://rishabh-portfolio-gules.vercel.app/"><img src="./assets/desk/link-portfolio.svg" width="122" alt="Portfolio"></a>
