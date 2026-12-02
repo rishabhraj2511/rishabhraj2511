@@ -14,10 +14,7 @@ I’m Rishabh. I like building tools that people can use straight from their bro
 
 ## Vanii
 
-<a href="https://rishabhraj2511.github.io/vanii/"><picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rishabhraj2511/rishabhraj2511/main/assets/showcase/vanii-compact.svg">
-  <img width="100%" src="./assets/showcase/vanii.svg" alt="Open Vanii, my multilingual meeting studio. Two illustrated captions show Hello in English and नमस्ते in Hindi.">
-</picture></a>
+<a href="https://rishabhraj2511.github.io/vanii/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rishabhraj2511/rishabhraj2511/main/assets/showcase/vanii-compact.svg"><img width="100%" src="./assets/showcase/vanii.svg" alt="Open Vanii, my multilingual meeting studio. Two illustrated captions show Hello in English and नमस्ते in Hindi."></picture></a>
 
 In **Vanii**, each person can choose their caption language while staying in the same call. I built it for small meetings, with video, screen sharing, chat and calendar invitations. For Hindi and English, participants can install a translation model for either direction.
 
