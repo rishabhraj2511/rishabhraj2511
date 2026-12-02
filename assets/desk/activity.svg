@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="163" viewBox="0 0 420 163" role="img" aria-labelledby="t d">
+<title id="t">Public commit activity</title>
+<desc id="d">Authored commits on default branches in seven selected public projects. Weekly totals from 2026-09-14 through 2026-12-02: 20, 0, 2, 4, 0, 0, 0, 3, 1, 0, 0, 0.</desc>
+<rect x="1" y="1" width="418" height="161" rx="12" fill="#202238" stroke="#5b5687"/>
+<g font-family="Inter,Arial,sans-serif"><text x="19" y="34" fill="#dcd7ff" font-size="19" font-weight="650">Public commit activity</text><text x="19" y="60" fill="#ece9fa" font-size="15">30 commits across 3 active projects</text></g>
+<g><title>Week 1: 20 commits</title><rect x="19" y="74" width="21" height="39" rx="2" fill="#81c3ff"/></g>
+<g><title>Week 2: 0 commits</title><rect x="51" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 3: 2 commits</title><rect x="83" y="109" width="21" height="4" rx="2" fill="#81c3ff"/></g>
+<g><title>Week 4: 4 commits</title><rect x="115" y="105" width="21" height="8" rx="2" fill="#a9a4fc"/></g>
+<g><title>Week 5: 0 commits</title><rect x="147" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 6: 0 commits</title><rect x="179" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 7: 0 commits</title><rect x="211" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 8: 3 commits</title><rect x="243" y="107" width="21" height="6" rx="2" fill="#a9a4fc"/></g>
+<g><title>Week 9: 1 commits</title><rect x="275" y="111" width="21" height="2" rx="2" fill="#81c3ff"/></g>
+<g><title>Week 10: 0 commits</title><rect x="307" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 11: 0 commits</title><rect x="339" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 12: 0 commits</title><rect x="371" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<text x="19" y="138" font-family="Consolas,monospace" font-size="12" fill="#c1bed4">12 weeks through 2026-12-02 UTC</text>
+</svg>
