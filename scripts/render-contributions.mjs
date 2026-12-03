@@ -44,28 +44,56 @@ const palette = ['#232e46','#316c85','#32aaae','#6cdbbf','#ffc68e'];
 function color(n) { return !n ? palette[0] : n<=2 ? palette[1] : n<=5 ? palette[2] : n<=9 ? palette[3] : palette[4]; }
 const frame = (height, heading, desc, body, css='', width=900) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc"><title id="title">${heading}</title><desc id="desc">${desc}</desc><style>${css}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="${width}" height="${height}" rx="16" fill="#121c30"/>${body}</svg>\n`;
-const cell = 13, left=26, top=86;
+const cell = 13, left=107, top=306;
 const tile = d => `<rect x="${left+d.column*cell}" y="${top+d.weekday*cell}" width="10" height="10" rx="2" fill="${color(d.contributionCount)}"><title>${d.date}: ${d.contributionCount} contributions</title></rect>`;
 const sorted = [...days].sort((a,b)=>a.column-b.column || ((a.column % 2) ? b.weekday-a.weekday : a.weekday-b.weekday));
 const route = sorted.map(d=>`${left+5+d.column*cell},${top+5+d.weekday*cell}`).join(' ');
+// An unfinished UTC day can still extend yesterday's streak.
+const last = days.at(-1);
+const streakDays = last.date === today && !last.contributionCount ? days.slice(0, -1) : days;
+let current = 0;
+for (let i = streakDays.length - 1; i >= 0 && streakDays[i].contributionCount > 0; i--) current++;
+
 const metrics = [
-  title(748,82,String(active.length),27,'#96e9cf',700),title(748,102,'active days',14),
-  title(748,139,String(longest),27,'#ffca99',700),title(748,159,'day longest streak',14),
-].join('');
+  {label:'Total active days', value:active.length, colors:['#74efc3','#92dfff']},
+  {label:'Current streak', value:current, colors:['#ffb789','#ff95bd']},
+  {label:'Longest streak', value:longest, colors:['#a99fff','#efa9ff']},
+];
+const metricDesc = metrics.map(m => m.label + ': ' + m.value + ' days').join('. ');
+const dialCSS = '.dial-lights{transform-box:view-box;transform-origin:0 0;animation:orbit 13s linear infinite}' +
+  '.dial-1{animation-duration:11s;animation-direction:reverse}.dial-2{animation-duration:16s}' +
+  '@keyframes orbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}';
+function dials(compact) {
+  const radius = compact ? 43 : 61;
+  const centers = compact ? [72,207,342] : [155,450,745];
+  const y = compact ? 127 : 154;
+  return metrics.map(({label,value,colors}, i) => {
+    const id = 'dial-' + i;
+    const center = 'text-anchor="middle"';
+    const defs = `<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient></defs>`;
+    const ring = `<circle r="${radius}" fill="none" stroke="url(#${id})" stroke-width="${compact ? 5 : 7}"/>`;
+    const lights = `<g class="dial-lights dial-${i}"><circle r="${radius+7}" fill="none" stroke="${colors[1]}" opacity=".74" pathLength="100" stroke-dasharray="18 82" stroke-linecap="round" stroke-width="2"/><circle cx="${radius+7}" cy="0" r="3" fill="${colors[0]}"/></g>`;
+    return `<g transform="translate(${centers[i]} ${y})">` + defs +
+      `<circle r="${radius+8}" fill="#19253c" stroke="#35445e"/>` + ring + lights +
+      title(0,compact?7:10,String(value),compact?31:46,colors[1],700,center) +
+      title(0,compact?23:31,'days',compact?12:14,'#d1dced',500,center) +
+      title(0,radius+(compact?28:35),label,compact?15:20,colors[0],700,center) + '</g>';
+  }).join('');
+}
 const tracerCSS = '.snake{animation:travel 50s linear infinite}@keyframes travel{from{stroke-dashoffset:7}to{stroke-dashoffset:-1000}}';
 function tracer(points, extra = '') {
   return `<polyline points="${points}" fill="none" stroke="#f8cf87" stroke-opacity=".9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" stroke-dasharray="7 1000" class="snake" ${extra}/>`;
 }
-const calendar = frame(204,'Contribution calendar',period + '. ' + total + ' contributions. Animated snake traces the weeks.',
-  title(25,37,'Contribution calendar',23,'#f1f7ff',700)+title(26,61,total+' contributions  ·  '+period,15,'#b6c6d8')+
-  days.map(tile).join('')+
-  tracer(route) + metrics, tracerCSS);
+const calendar = frame(423,'GitHub activity',period + '. ' + total + ' contributions. ' + metricDesc,
+  title(31,39,'GitHub activity',26,'#f1f7ff',700) + title(32,65,total+' contributions  ·  '+period,16,'#c5d3e4') +
+  dials(false) + title(left,289,'Contribution calendar',16,'#ceddf2',600) +
+  days.map(tile).join('') + tracer(route), tracerCSS + dialCSS);
 const columnsPerRow = Math.ceil(weeks.length / 2);
 const month = new Intl.DateTimeFormat('en', { month:'short', year:'2-digit', timeZone:'UTC' });
 const strips = [0, 1].map(row => {
   const strip = days.filter(d => Math.floor(d.column / columnsPerRow) === row);
   if (!strip.length) return '';
-  const y = 88 + row * 126;
+  const y = 237 + row * 124;
   const range = month.format(new Date(strip[0].date)) + ' – ' + month.format(new Date(strip.at(-1).date));
   const squares = strip.map(d =>
     `<rect x="${18 + d.column % columnsPerRow * 14}" y="${y + 12 + d.weekday * 13}" width="11" height="10" rx="2" fill="${color(d.contributionCount)}"><title>${d.date}: ${d.contributionCount}</title></rect>`
@@ -75,10 +103,9 @@ const strips = [0, 1].map(row => {
   ).join(' ');
   return title(18,y,range,14,'#b6c6d8',600) + squares + tracer(points, `style="animation-duration:26s;animation-delay:-${row * 13}s"`);
 });
-const calendarCompact = frame(344,'Contribution calendar',period + '. ' + total + ' contributions.',
-  title(18,35,'Contribution calendar',24,'#f1f7ff',700) +
-  title(18,59,total + ' contributions · ' + active.length + ' active days',16,'#96e9cf') +
-  strips.join('') + title(18,328,'Longest streak: ' + longest + ' days',16,'#ffd3a6',600), tracerCSS, 414);
+const calendarCompact = frame(481,'GitHub activity',period + '. ' + total+' contributions. '+metricDesc,
+  title(18,33,'GitHub activity',24,'#f1f7ff',700) + title(18,56,total+' contributions  ·  '+period,14,'#c5d3e4') +
+  dials(true) + strips.join(''), tracerCSS + dialCSS, 414);
 const polygons = [];
 for (const d of days) {
   const n=d.contributionCount, x=94+d.column*12.6-d.weekday*7.3, y=139+d.column*.65+d.weekday*4.8;
