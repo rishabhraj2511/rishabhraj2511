@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="163" viewBox="0 0 420 163" role="img" aria-labelledby="t d">
 <title id="t">Public commit activity</title>
-<desc id="d">Authored commits on default branches in seven selected public projects. Weekly totals from 2026-09-14 through 2026-12-03: 20, 0, 2, 4, 0, 0, 0, 3, 1, 0, 0, 0.</desc>
+<desc id="d">Authored commits on default branches in seven selected public projects. Weekly totals from 2026-09-14 through 2026-12-04: 20, 0, 2, 4, 0, 0, 0, 3, 1, 0, 0, 0.</desc>
 <style>
   .week{animation:highlight 5.4s ease-in-out infinite}
   .scan{stroke-dasharray:14 86;animation:scan 5.4s linear infinite}
@@ -24,5 +24,5 @@
 <g><title>Week 12: 0 commits</title><rect class="week" style="animation-delay:-0.1200000000000001s" x="371" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g></g>
 <path d="M19 117H392" fill="none" stroke="#665d80" stroke-width="1"/>
 <path class="scan" pathLength="100" d="M19 117H392" fill="none" stroke="#f8dba8" stroke-linecap="round" stroke-width="2"/>
-<text x="19" y="138" font-family="Consolas,monospace" font-size="12" fill="#c1bed4">12 weeks through 2026-12-03 UTC</text>
+<text x="19" y="138" font-family="Consolas,monospace" font-size="12" fill="#c1bed4">12 weeks through 2026-12-04 UTC</text>
 </svg>
