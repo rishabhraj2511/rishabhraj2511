@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="163" viewBox="0 0 420 163" role="img" aria-labelledby="t d">
 <title id="t">Public commit activity</title>
-<desc id="d">Authored commits on default branches in seven selected public projects. Weekly totals from 2026-09-14 through 2026-12-06: 20, 0, 2, 4, 0, 0, 0, 3, 1, 0, 0, 0.</desc>
+<desc id="d">Authored commits on default branches in seven selected public projects. Weekly totals from 2026-09-21 through 2026-12-07: 0, 2, 4, 0, 0, 0, 3, 1, 0, 0, 0, 0.</desc>
 <style>
   .week{animation:highlight 5.4s ease-in-out infinite}
   .scan{stroke-dasharray:14 86;animation:scan 5.4s linear infinite}
@@ -9,20 +9,20 @@
   @media(prefers-reduced-motion:reduce){*{animation:none!important}.scan{display:none}}
 </style>
 <rect x="1" y="1" width="418" height="161" rx="12" fill="#202238" stroke="#5b5687"/>
-<g font-family="Inter,Arial,sans-serif"><text x="19" y="34" fill="#dcd7ff" font-size="19" font-weight="650">Public commit activity</text><text x="19" y="60" fill="#ece9fa" font-size="15">30 commits across 3 active projects</text></g>
-<g stroke="#f8dba8" stroke-width="1.4" stroke-opacity="0"><g><title>Week 1: 20 commits</title><rect class="week" style="animation-delay:-3.2s" x="19" y="74" width="21" height="39" rx="2" fill="#81c3ff"/></g>
-<g><title>Week 2: 0 commits</title><rect class="week" style="animation-delay:-2.92s" x="51" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
-<g><title>Week 3: 2 commits</title><rect class="week" style="animation-delay:-2.64s" x="83" y="109" width="21" height="4" rx="2" fill="#81c3ff"/></g>
-<g><title>Week 4: 4 commits</title><rect class="week" style="animation-delay:-2.3600000000000003s" x="115" y="105" width="21" height="8" rx="2" fill="#a9a4fc"/></g>
+<g font-family="Inter,Arial,sans-serif"><text x="19" y="34" fill="#dcd7ff" font-size="19" font-weight="650">Public commit activity</text><text x="19" y="60" fill="#ece9fa" font-size="15">10 commits across 3 active projects</text></g>
+<g stroke="#f8dba8" stroke-width="1.4" stroke-opacity="0"><g><title>Week 1: 0 commits</title><rect class="week" style="animation-delay:-3.2s" x="19" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
+<g><title>Week 2: 2 commits</title><rect class="week" style="animation-delay:-2.92s" x="51" y="93" width="21" height="20" rx="2" fill="#a9a4fc"/></g>
+<g><title>Week 3: 4 commits</title><rect class="week" style="animation-delay:-2.64s" x="83" y="74" width="21" height="39" rx="2" fill="#81c3ff"/></g>
+<g><title>Week 4: 0 commits</title><rect class="week" style="animation-delay:-2.3600000000000003s" x="115" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
 <g><title>Week 5: 0 commits</title><rect class="week" style="animation-delay:-2.08s" x="147" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
 <g><title>Week 6: 0 commits</title><rect class="week" style="animation-delay:-1.8s" x="179" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
-<g><title>Week 7: 0 commits</title><rect class="week" style="animation-delay:-1.52s" x="211" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
-<g><title>Week 8: 3 commits</title><rect class="week" style="animation-delay:-1.24s" x="243" y="107" width="21" height="6" rx="2" fill="#a9a4fc"/></g>
-<g><title>Week 9: 1 commits</title><rect class="week" style="animation-delay:-0.96s" x="275" y="111" width="21" height="2" rx="2" fill="#81c3ff"/></g>
+<g><title>Week 7: 3 commits</title><rect class="week" style="animation-delay:-1.52s" x="211" y="84" width="21" height="29" rx="2" fill="#81c3ff"/></g>
+<g><title>Week 8: 1 commits</title><rect class="week" style="animation-delay:-1.24s" x="243" y="103" width="21" height="10" rx="2" fill="#a9a4fc"/></g>
+<g><title>Week 9: 0 commits</title><rect class="week" style="animation-delay:-0.96s" x="275" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
 <g><title>Week 10: 0 commits</title><rect class="week" style="animation-delay:-0.6799999999999997s" x="307" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
 <g><title>Week 11: 0 commits</title><rect class="week" style="animation-delay:-0.3999999999999999s" x="339" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g>
 <g><title>Week 12: 0 commits</title><rect class="week" style="animation-delay:-0.1200000000000001s" x="371" y="111" width="21" height="2" rx="2" fill="#3b435c"/></g></g>
 <path d="M19 117H392" fill="none" stroke="#665d80" stroke-width="1"/>
 <path class="scan" pathLength="100" d="M19 117H392" fill="none" stroke="#f8dba8" stroke-linecap="round" stroke-width="2"/>
-<text x="19" y="138" font-family="Consolas,monospace" font-size="12" fill="#c1bed4">12 weeks through 2026-12-06 UTC</text>
+<text x="19" y="138" font-family="Consolas,monospace" font-size="12" fill="#c1bed4">12 weeks through 2026-12-07 UTC</text>
 </svg>
